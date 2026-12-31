@@ -46,7 +46,7 @@ either = "=1.19.0"
 fixedbitset = "=0.5.9"
 bitset-fixed = "=0.1.0"
 rustc-hash = "=2.1.4"
-smallvec = "=1.16.6"
+smallvec = "=2.0.0"
 
 [dev-dependencies]
 cli_test_dir = "*"
